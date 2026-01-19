@@ -1,0 +1,67 @@
+
+** start of index.html **
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Survey Form</title>
+  </head>
+
+  <body>
+    <h1 id="title">Survey Form</h1>
+    <p id="description"><strong>please consider this survey</strong></p>
+    <form id="survey-form">
+
+      <label id="name-label" for="name">FULL NAME:(required)</label>
+      <input placeholder="e.g., John Doe" required type="text" id="name" name=""></br>
+
+      <label id="email-label" for="email">EMAIL:(required)</label>
+      <input placeholder="example@email.com" required type="email" id="email" name=""></br>
+
+      <label id="number-label" for="number">AGE:(optional)</label>
+      <input placeholder="Age" min="3" max="99" required type="number" id="number" name=""></br>
+
+<legend>How Many Years Experience?</legend>
+      <select id="dropdown">
+        <option value="">One</option>
+        <option value="">Three</option>
+       <option value="">Five</option>
+        <option value="">Seven</option>
+      </select></br>
+
+<fieldset>
+  <legend>COMMITMENT</legend>
+  <p>Are you able to commit for 6 Months?</p>
+  <label for="yes-option">Yes</label>
+  <input type="radio" id="yes-option" name="commitment" value="yes-option">
+  <label for="no-option">No</label>
+  <input type="radio" id="no-option" name="commitment" value="no-option"></br>
+
+<fieldset>
+  <legend>What would you like to see improved? (Check all that apply)</legend>
+  <label for="one">One</label>
+  <input type="checkbox" id="one" name="" value="one">
+  <label for="two">Two</label>
+  <input type="checkbox" id="two" name="" value="two">
+  <label for="three">Three</label>
+  <input type="checkbox" id="three" name="" value="three">
+  <label for="four">Four</label>
+  <input type="checkbox" id="four" name="" value="four">
+
+<textarea rows="3" col="5"></textarea>
+<button id="submit">Button</button>
+</fieldset>
+ 
+
+
+
+</fieldset>
+     
+
+    </form>
+  </body>
+</html>
+
+** end of index.html **
+
