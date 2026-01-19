@@ -5,7 +5,7 @@
 This project is a "Rough" Survey Form built as part of curriculum
 
 ##Features
-- Rrsponsive layout
+- Responsive layout
 - Form elements for users detail and payment
 - Basic Accessibility and semantic HTML
 
